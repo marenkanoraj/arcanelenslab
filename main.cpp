@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void balanced_sum() {
     int left = 1 + 2 + 3;
     int right = 4 + 2;
@@ -45,18 +36,15 @@ void center_digit() {
 }
 
 extern "C" int cobalt_beacon();
-extern "C" void vivid_harbor();
-extern "C" void still_beacon();
-extern "C" void amber_canyon();
+extern "C" void noble_orbit();
+extern "C" void frost_quartz();
 
 int main() {
-    is_palindrome();
     balanced_sum();
     sum_evens();
     greatest_divisor();
     center_digit();
-    vivid_harbor();
-    still_beacon();
-    amber_canyon();
+    noble_orbit();
+    frost_quartz();
     return cobalt_beacon();
 }
