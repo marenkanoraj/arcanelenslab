@@ -10,12 +10,6 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void double_value() {
-    int x = 21;
-    int doubled = x * 2;
-    (void)doubled;
-}
-
 void balanced_sum() {
     int left = 1 + 2 + 3;
     int right = 4 + 2;
@@ -51,19 +45,18 @@ void center_digit() {
 }
 
 extern "C" int cobalt_beacon();
-extern "C" void amber_bridge();
-extern "C" void cobalt_haven();
-extern "C" void brisk_thorn();
+extern "C" void vivid_harbor();
+extern "C" void still_beacon();
+extern "C" void amber_canyon();
 
 int main() {
     is_palindrome();
-    double_value();
     balanced_sum();
     sum_evens();
     greatest_divisor();
     center_digit();
-    amber_bridge();
-    cobalt_haven();
-    brisk_thorn();
+    vivid_harbor();
+    still_beacon();
+    amber_canyon();
     return cobalt_beacon();
 }
