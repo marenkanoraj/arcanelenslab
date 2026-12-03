@@ -35,16 +35,37 @@ void center_digit() {
     (void)center;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int cobalt_beacon();
-extern "C" void noble_orbit();
-extern "C" void frost_quartz();
+extern "C" void golden_cove();
+extern "C" void gentle_compass();
+extern "C" void cedar_marble();
+extern "C" void radiant_vale();
 
 int main() {
     balanced_sum();
     sum_evens();
     greatest_divisor();
     center_digit();
-    noble_orbit();
-    frost_quartz();
+    is_palindrome();
+    double_value();
+    golden_cove();
+    gentle_compass();
+    cedar_marble();
+    radiant_vale();
     return cobalt_beacon();
 }
